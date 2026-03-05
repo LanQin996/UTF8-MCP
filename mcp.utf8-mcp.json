@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "UTF8-MCP": {
+      "command": "cmd",
+      "args": [
+        "/c",
+        "npx",
+        "-y",
+        "utf8-mcp"
+      ]
+    }
+  }
+}

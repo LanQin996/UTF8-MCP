@@ -1,0 +1,41 @@
+{
+  "name": "utf8-mcp",
+  "version": "1.0.1",
+  "description": "UTF8-MCP local server that enforces UTF-8 text workflows",
+  "main": "mcp-utf8/server.js",
+  "bin": {
+    "utf8-mcp": "mcp-utf8/server.js",
+    "utf8-mcp-scan": "mcp-utf8/scan.js"
+  },
+  "files": [
+    "mcp-utf8",
+    "README.md",
+    "AGENTS.md"
+  ],
+  "scripts": {
+    "start": "node ./mcp-utf8/server.js",
+    "scan:utf8": "node ./mcp-utf8/scan.js .",
+    "test": "node --test \"test/**/*.test.js\"",
+    "test:unit": "node --test \"test/unit/*.test.js\"",
+    "test:integration": "node --test \"test/integration/*.test.js\"",
+    "test:e2e": "node --test \"test/e2e/*.test.js\"",
+    "pack:check": "npm pack --dry-run",
+    "publish:dry-run": "npm publish --access public --dry-run",
+    "prepublishOnly": "npm test"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "utf8",
+    "encoding",
+    "utf8-mcp"
+  ],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.27.1",
+    "iconv-lite": "^0.7.2",
+    "zod": "^4.3.6"
+  }
+}
